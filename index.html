@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setu: one Windows app for all your databases</title>
+<meta name="description" content="Setu is a database client for Windows. Browse tables, edit rows, write SQL and turn results into charts and reports across PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Snowflake and 11 more. Free for 14 days.">
+<meta name="theme-color" content="#0B6E8A">
+<meta property="og:title" content="Setu: one Windows app for all your databases">
+<meta property="og:description" content="Browse, edit, query and chart 17 kinds of databases from one desktop app. Passwords stay on your computer.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="Setu home"><img src="assets/logo.svg" alt="" width="28" height="28"><span>Setu</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#databases">Databases</a>
+      <a href="#trust">Privacy</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" href="#download" data-dl>Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <h1>All your databases.<br>One Windows app.</h1>
+    <p class="lede">Browse tables, fix a row, write a query and turn the answer into a chart, without switching tools. Setu works with PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Snowflake and 11 more, and your passwords never leave your computer.</p>
+    <div class="dl" id="download">
+      <a class="btn btn-lg" data-dl href="downloads/Setu-Setup-1.0.0.exe">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
+        Download for Windows
+      </a>
+      <p class="dl-meta"><span data-ver>Version 1.0.0</span>, <span data-size>70 MB</span>. Windows 10 and 11, 64-bit. Free for 14 days, no account needed.</p>
+      <p class="dl-alt"><a href="#install">How to install</a><span data-zip-wrap hidden> or get the <a data-zip href="#">portable zip</a></span></p>
+    </div>
+  </div>
+
+  <div class="stage-band">
+  <figure class="stage wrap-wide">
+    <div class="compare" style="--pos:58%">
+      <img class="cmp-dark" src="assets/shot-dark.webp" srcset="assets/shot-dark-sm.webp 900w, assets/shot-dark.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px" width="1600" height="956" alt="Setu in dark theme showing the orders table">
+      <img class="cmp-light" src="assets/shot-light.webp" srcset="assets/shot-light-sm.webp 900w, assets/shot-light.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px" width="1600" height="956" alt="Setu in light theme showing the orders table">
+      <span class="cmp-line" aria-hidden="true"><span class="cmp-knob"></span></span>
+      <input class="cmp-range" type="range" min="0" max="100" value="58" aria-label="Slide to compare the light and dark theme">
+    </div>
+    <figcaption>Drag across the picture to see both themes. Setu follows your Windows setting.</figcaption>
+  </figure>
+  </div>
+</section>
+
+<section class="dbs" id="databases">
+  <div class="wrap dbs-in">
+    <h2>Works with 17 databases</h2>
+    <div class="db-groups">
+      <div><h3>Relational</h3><p>PostgreSQL, MySQL, SQL Server, Oracle, SQLite, MariaDB, CockroachDB, TiDB, openGauss</p></div>
+      <div><h3>Warehouses and analytics</h3><p>Snowflake, BigQuery, Redshift, ClickHouse, DuckDB, Doris, StarRocks</p></div>
+      <div><h3>Documents</h3><p>MongoDB, with familiar <code>db.orders.find()</code> commands</p></div>
+    </div>
+    <p class="dbs-note">Connect directly, over SSL, or through an SSH tunnel. Sign in with Microsoft Entra for Azure SQL, or IAM for Amazon RDS.</p>
+  </div>
+</section>
+
+<section class="chapter" id="features">
+  <div class="wrap ch-grid">
+    <div class="ch-text">
+      <h2>Look around without writing SQL</h2>
+      <p>Open any table and read it like a spreadsheet. Filter with a simple condition, sort, page through millions of rows, and change a value by double-clicking it. Nothing is written until you press Save.</p>
+      <ul class="ticks">
+        <li>Edit, add and delete rows with a clear Save or Discard</li>
+        <li>Import CSV and Excel files, export to CSV, JSON or SQL inserts</li>
+        <li>See structure, keys and an entity diagram for any schema</li>
+      </ul>
+    </div>
+    <div class="ch-shot"><img loading="lazy" src="assets/shot-table.webp" srcset="assets/shot-table-sm.webp 900w, assets/shot-table.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="956" alt="Browsing the orders table in Setu with filter and edit controls"></div>
+  </div>
+</section>
+
+<section class="chapter flip">
+  <div class="wrap ch-grid">
+    <div class="ch-text">
+      <h2>Write a query, see the answer as a chart</h2>
+      <p>The editor colours your SQL, completes table and column names, and runs with Ctrl+Enter. One click turns the result into a bar, line or pie chart that you can pin to a dashboard or send as a report.</p>
+      <ul class="ticks">
+        <li>Doctor explains slow queries and suggests fixes</li>
+        <li>Visual query builder and pivot tables for people who prefer clicking</li>
+        <li>Query across two databases at once and compare the results</li>
+      </ul>
+    </div>
+    <div class="ch-shot stack">
+      <img loading="lazy" src="assets/shot-query.webp" srcset="assets/shot-query-sm.webp 900w, assets/shot-query.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="956" alt="A revenue by city SQL query and its results in Setu">
+      <img loading="lazy" class="over" src="assets/shot-chartcrop.webp" srcset="assets/shot-chartcrop-sm.webp 700w, assets/shot-chartcrop.webp 1200w" sizes="(max-width: 900px) 60vw, 30vw" width="1200" height="878" alt="The same result shown as a bar chart">
+    </div>
+  </div>
+</section>
+
+<section class="pillars">
+  <div class="wrap pil-grid">
+    <div class="pil">
+      <h2>Ask in plain English</h2>
+      <p>Type “top ten customers by revenue this year” and Setu writes the SQL, shows it to you, and runs it only when you say so. Use your own key for Claude or any OpenAI-compatible service, or a local model through Ollama so nothing leaves your computer.</p>
+    </div>
+    <div class="pil">
+      <h2>Keep work running on its own</h2>
+      <p>Schedule reports by email, get an alert in Slack or Teams when a number crosses a line, copy data between databases on a timetable, and run data-quality checks that tell you when something looks wrong.</p>
+    </div>
+  </div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <h2>And the tools you reach for once a week</h2>
+    <dl class="more-list">
+      <div><dt>Schema compare</dt><dd>See what differs between two databases and get the script to fix it.</dd></div>
+      <div><dt>Data diff</dt><dd>Row-by-row differences between two tables.</dd></div>
+      <div><dt>Copy table</dt><dd>Move a table and its data from one database to another.</dd></div>
+      <div><dt>Mock data</dt><dd>Fill a test table with realistic rows.</dd></div>
+      <div><dt>Snapshots</dt><dd>Save a table’s rows before a risky change and restore them later.</dd></div>
+      <div><dt>Notebooks</dt><dd>Mix notes, queries and charts on one page.</dd></div>
+      <div><dt>Dashboards</dt><dd>Pin charts, add filters, save a snapshot page to share.</dd></div>
+      <div><dt>Migrations</dt><dd>Numbered schema changes, applied in order, with a record of what ran.</dd></div>
+      <div><dt>Glossary and lineage</dt><dd>Explain what columns mean and see where data comes from.</dd></div>
+      <div><dt>Published APIs</dt><dd>Turn a saved query into a small web endpoint, with an optional key.</dd></div>
+      <div><dt>Version history</dt><dd>Every saved query, report and dashboard keeps its last 25 versions.</dd></div>
+      <div><dt>Sync and backup</dt><dd>Keep your saved work the same on two PCs through a shared folder.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="trust" id="trust">
+  <div class="wrap">
+    <h2>Careful with your data by design</h2>
+    <p class="trust-lede">Setu is a desktop app, not a website. Your connections and results stay on your PC, and it works the same with no internet beyond the databases you connect to.</p>
+    <div class="trust-grid">
+      <div><h3>Passwords locked to your Windows account</h3><p>Saved passwords and keys are encrypted with AES-256, using a key protected by Windows itself.</p></div>
+      <div><h3>Safe mode for production</h3><p>Mark a connection as production and Setu blocks changes, or asks for a second person’s approval first.</p></div>
+      <div><h3>Users, roles and an audit trail</h3><p>Turn on sign-in, give people read-only or editor access, hide sensitive columns, and see who ran what.</p></div>
+      <div><h3>No account, no tracking</h3><p>You don’t sign up, and Setu sends no usage data anywhere. It keeps a daily backup of your saved work on your own disk.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap inst-grid">
+    <div>
+      <h2>Install in a minute</h2>
+      <ol class="steps">
+        <li><strong>Download</strong> <span>Setu-Setup-1.0.0.exe from the button at the top of this page.</span></li>
+        <li><strong>Open it</strong> <span>This first release is not code-signed yet, so Windows may show “Windows protected your PC”. Choose <em>More info</em>, then <em>Run anyway</em>. No administrator rights are needed.</span></li>
+        <li><strong>Connect</strong> <span>Setu opens in its own window. Pick your database type, enter the host and password, and press Test.</span></li>
+      </ol>
+    </div>
+    <div class="verify">
+      <h3>Check the file</h3>
+      <p>To confirm your download is exactly the file we published, run this in PowerShell in your Downloads folder and compare the result.</p>
+      <pre><code>Get-FileHash .\Setu-Setup-1.0.0.exe</code></pre>
+      <p class="hash-label">SHA-256</p>
+      <div class="hash"><code data-sha>B56FEEEE7931A4F985BCCA6E06CBA0DBCB70EA36E7368670BA3F4E061F334CEF</code><button type="button" class="copy" data-copy-sha>Copy</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap price-in">
+    <div>
+      <h2>Free for 14 days. Then a licence.</h2>
+      <p>Every feature is open during the trial, with no card and no sign-up. After that, Setu needs a licence key. Prices depend on how many people will use it, so write to us and we’ll reply with a quote.</p>
+    </div>
+    <div class="price-cta">
+      <a class="btn" data-mail href="mailto:bavisettikalyan109@gmail.com?subject=Setu%20licence">Ask for a quote</a>
+      <p>or email <a data-mail-text href="mailto:bavisettikalyan109@gmail.com">bavisettikalyan109@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Does Setu work on Mac or Linux?</summary><p>Not yet. Setu 1.0 is for Windows 10 and 11 (64-bit).</p></details>
+    <details><summary>Does it need the internet?</summary><p>Only to reach the databases you connect to, and the AI service if you choose to use one. Setu itself has no online account.</p></details>
+    <details><summary>Where is my data kept?</summary><p>In a folder called <code>.setu</code> inside your Windows user folder: your connections, saved queries, reports and settings, plus a daily backup. Uninstalling Setu leaves it in place.</p></details>
+    <details><summary>Is anything sent to an AI company?</summary><p>Only if you turn on the AI features and add your own key. Setu then sends your table structure and your question to the provider you picked. With a local model through Ollama, nothing leaves your computer.</p></details>
+    <details><summary>How do I update?</summary><p>Download the new installer and run it. It replaces the app and keeps all your connections and saved work.</p></details>
+    <details><summary>What happens when the trial ends?</summary><p>Setu asks for a licence key before you can keep working. Your saved work stays on your PC and comes back as soon as you enter a key.</p></details>
+    <details><summary>How do I uninstall?</summary><p>Settings, then Apps, then Installed apps. Find Setu and choose Uninstall.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand"><img src="assets/logo.svg" alt="" width="24" height="24"><span>Setu</span></div>
+    <p>Setu <span data-ver-num>1.0.0</span> for Windows</p>
+    <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a data-mail-text href="mailto:bavisettikalyan109@gmail.com">Contact</a></nav>
+    <p class="copy-r">© <span data-year>2026</span> Setu</p>
+  </div>
+</footer>
+</body>
+</html>
