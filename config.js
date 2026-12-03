@@ -1,4 +1,22 @@
 /* Edit this file when you publish a new version. Every download button and label reads from here. */
+
+// Google Site Name metadata. These tags are added to <head> before the page renders.
+const siteNameMeta = document.createElement('meta');
+siteNameMeta.setAttribute('property', 'og:site_name');
+siteNameMeta.setAttribute('content', 'dbsetu');
+document.head.appendChild(siteNameMeta);
+
+const websiteSchema = document.createElement('script');
+websiteSchema.type = 'application/ld+json';
+websiteSchema.textContent = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'dbsetu',
+  alternateName: 'DBSetu',
+  url: 'https://www.dbsetu.com/'
+});
+document.head.appendChild(websiteSchema);
+
 window.SETU = {
   version: '1.0.0',
   // Where the installer lives. A path inside this website, or a full https:// link
